@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<!-- Tells the browser: This is an HTML5 document -->
+
+<html lang="en">
+<!-- lang="en" means the language of this page is English -->
+
+    <head>
+    <!-- HEAD: Information about the page. This part is NOT visible on the screen -->
+
+        <meta charset="UTF-8">
+        <!-- Supports all characters and symbols correctly -->
+
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- Makes the page responsive, so it looks good on mobile and laptop -->
+
+        <meta name="description" content="Portfolio of Rochak Rimal, a student in Nepal learning web development, Excel, 
+        software development and AI prompting.">
+        <!-- Description shown on Google search under your website name -->
+
+        <title>Contact | Rochak Rimal</title>
+        <!-- Title shown on the browser tab -->
+
+        <!-- Load Google Fonts: Bricolage Grotesque for headings, DM Sans for normal text -->
+        <link href="https://fonts.googleapis.com
+        /css2?family=
+        Bricolage+Grotesque:
+        wght@600;800
+        &family=
+        DM+Sans:
+        wght@400;600
+        &display=swap" 
+        rel="stylesheet">
+
+        <!-- Connect your CSS file for design, colors, and layout -->
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <!-- HEAD ends here -->
+
+    <body>
+    <!-- BODY: Everything visible on the screen starts from here -->
+
+        <!-- ================= HEADER / NAVIGATION ================= -->
+        <header>
+
+            <nav class="wrap" aria-label="Main">
+            <!-- Navigation bar. aria-label helps screen readers understand this is the main menu -->
+
+                <!-- Your name / logo. Clicking it goes to Home page -->
+                <a class="brand" href="index.html">Rochak Rimal</a>
+
+                <!-- Menu links to other pages -->
+                <div>
+                    <a href="index.html">Home</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+
+            </nav>
+
+        </header>
+        <!-- HEADER ends here -->
+
+        <!-- ================= MAIN CONTENT ================= -->
+        <main>
+
+            <section class="band contact" id="contact">
+            <!-- Contact section. id="contact" is used to jump to this section -->
+
+                <div class="wrap">
+                <!-- wrap class keeps content in the center with proper width -->
+
+                    <!-- Main heading of this page -->
+                    <h1>Let's talk</h1>
+
+                    <!-- Small description text below heading -->
+                    <p>Have an idea, a project or an opportunity? Send me an email.</p>
+
+                    <!-- Button: Opens Gmail in a new tab with your email already filled -->
+                    <!-- target="_blank" = open in new tab, rel="noopener" = for security -->
+                    <a class="btn" 
+                    href="https://mail.google.com/mail/
+                    ?view=cm&amp;
+                    fs=1&amp;
+                    to=rochakrimal10@gmail.com" 
+                    target="_blank" rel="noopener">
+                        Email me with Gmail
+                    </a>
+
+                    <!-- Shows your email address and a second option for other email apps -->
+                    <p>
+                        rochakrimal10@gmail.com
+                        <br>
+                        <!-- <br> creates a line break -->
+
+                        <!-- mailto: opens the user's default email app like Outlook -->
+                        <a href="mailto:rochakrimal10@gmail.com">
+                            <u>Use another email app</u>
+                        </a>
+                    </p>
+
+                </div>
+
+            </section>
+
+        </main>
+        <!-- MAIN CONTENT ends here -->
+
+        <!-- ================= FOOTER ================= -->
+        <footer class="wrap">
+            <!-- Bottom line of the page -->
+            Designed and built by Rochak Rimal
+        </footer>
+
+        <!-- Connect your JavaScript file. Placed at the end so page loads faster -->
+        <script src="script.js"></script>
+
+    </body>
+    <!-- BODY ends here -->
+
+</html>
+<!-- HTML document ends here -->

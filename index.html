@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<!-- Tells the browser: This is an HTML5 document -->
+
+<html lang="en">
+<!-- lang="en" means the language of this page is English -->
+
+    <head>
+    <!-- HEAD: Information about the page. This part is NOT visible on the screen -->
+
+        <meta charset="UTF-8">
+        <!-- Supports all characters and symbols correctly -->
+
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- Makes the page responsive, so it looks good on mobile and laptop -->
+
+        <meta name="description" content="Portfolio of Rochak Rimal, a student in Nepal learning web development, Excel, software development and AI prompting.">
+        <!-- Description shown on Google search under your website name -->
+
+        <title>Home | Rochak Rimal</title>
+        <!-- Title shown on the browser tab -->
+
+        <!-- Load Google Fonts: Bricolage Grotesque for headings, DM Sans for normal text -->
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+        <!-- Connect your CSS file for design, colors, and layout -->
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <!-- HEAD ends here -->
+
+    <body>
+    <!-- BODY: Everything visible on the screen starts from here -->
+
+        <!-- ================= HEADER / NAVIGATION ================= -->
+        <header>
+
+            <nav class="wrap" aria-label="Main">
+            <!-- Navigation bar. aria-label helps screen readers understand this is the main menu -->
+
+                <!-- Your name / logo. Clicking it goes to Home page -->
+                <a class="brand" href="index.html">Rochak Rimal</a>
+
+                <!-- Menu links to other pages -->
+                <div>
+                    <a href="index.html">Home</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+
+            </nav>
+
+        </header>
+        <!-- HEADER ends here -->
+
+        <!-- ================= MAIN CONTENT ================= -->
+        <main>
+
+            <!-- ========== HERO SECTION: First big section visitors see ========== -->
+            <section class="wrap hero">
+
+                <!-- Left side: Text introduction -->
+                <div>
+
+                    <!-- Main heading -->
+                    <h1>Hi, I'm Rochak.</h1>
+
+                    <!-- Your role. The span text will change automatically by JavaScript -->
+                    <!-- id="rotatingRole" is used by script.js to find and change this text -->
+                    <p class="role">
+                        I'm an <span id="rotatingRole">Aspiring Web Developer</span>
+                    </p>
+
+                    <!-- Short introduction paragraph -->
+                    <p>
+                        A first-semester student at Pokhara University, learning web development,
+                        Excel and data management, software development and AI prompting.
+                    </p>
+
+                    <!-- Action buttons -->
+                    <p class="actions">
+
+                        <!-- Primary button: Goes to Skills page -->
+                        <a class="btn" href="skills.html">See my skills</a>
+
+                        <!-- Secondary button: ghost class makes it transparent style. Goes to Contact page -->
+                        <a class="btn ghost" href="contact.html">Contact me</a>
+
+                    </p>
+
+                </div>
+                <!-- Left side text ends here -->
+
+                <!-- Right side: Your profile photo -->
+                <!-- alt="My Photo" is shown if image does not load, and helps blind users -->
+                <img src="img.png" alt="My Photo" height="300" width="300" />
+
+            </section>
+            <!-- HERO SECTION ends here -->
+
+            <!-- ========== ABOUT SECTION ========== -->
+            <section class="wrap split" id="about">
+            <!-- split class divides this section into 2 columns: heading left, text right -->
+            <!-- id="about" is used to jump directly to this section -->
+
+                <!-- Section heading -->
+                <h2>About me</h2>
+
+                <!-- Right side content -->
+                <div>
+
+                    <!-- Lead class makes this first line bigger and highlighted -->
+                    <p class="lead">
+                        Every great skill starts with curiosity, and every great project starts with an idea.
+                    </p>
+
+                    <!-- Normal paragraph about yourself -->
+                    <p>
+                        I'm based in Nepal and exploring how technology can solve everyday problems.
+                        I enjoy learning new tools step by step and turning ideas into practical
+                        digital experiences.
+                    </p>
+
+                </div>
+
+            </section>
+            <!-- ABOUT SECTION ends here -->
+
+            <!-- ========== EDUCATION SECTION ========== -->
+            <section class="wrap split">
+            <!-- Same split layout: heading left, details right -->
+
+                <!-- Section heading -->
+                <h2>Education</h2>
+
+                <!-- Education details box -->
+                <div class="empty">
+
+                    <!-- University name -->
+                    <h3>Pokhara University</h3>
+
+                    <!-- Current status -->
+                    <p>Currently in the first semester.</p>
+
+                </div>
+
+            </section>
+            <!-- EDUCATION SECTION ends here -->
+
+        </main>
+        <!-- MAIN CONTENT ends here -->
+
+        <!-- ================= FOOTER ================= -->
+        <footer class="wrap">
+            <!-- Bottom line of the page -->
+            Designed and built by Rochak Rimal
+        </footer>
+
+        <!-- Connect your JavaScript file. Placed at the end so page loads faster -->
+        <!-- This script changes your rotating role text in the hero section -->
+        <script src="script.js"></script>
+
+    </body>
+    <!-- BODY ends here -->
+
+</html>
+<!-- HTML document ends here -->

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!-- Tells the browser: This is an HTML5 document -->
+
+<html lang="en">
+<!-- lang="en" means the language of this page is English -->
+
+    <head>
+    <!-- HEAD: Information about the page. NOT visible on screen -->
+
+        <meta charset="UTF-8">
+        <!-- Supports all characters and symbols correctly -->
+
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- Makes page responsive for mobile and laptop -->
+
+        <meta name="description" content="Portfolio of Rochak Rimal, a student in Nepal learning web development, 
+        Excel, software development and AI prompting.">
+        <!-- Description shown on Google search -->
+
+        <title>Skills | Rochak Rimal</title>
+        <!-- Title shown on browser tab -->
+
+        <!-- Load Google Fonts: Bricolage Grotesque for headings, DM Sans for normal text -->
+        <link href="https://fonts.googleapis.com/css2?
+        family=Bricolage+Grotesque:
+        wght@600;800
+        &family=DM+Sans:
+        wght@400;600
+        &display=swap" 
+        rel="stylesheet">
+
+        <!-- Connect CSS file for design, colors, and layout -->
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <!-- HEAD ends here -->
+
+    <body>
+    <!-- BODY: Everything visible on screen starts here -->
+
+        <!-- ================= HEADER / NAVIGATION ================= -->
+        <header>
+
+            <nav class="wrap" aria-label="Main">
+            <!-- Navigation bar -->
+
+                <!-- Your name / logo. Clicking it goes to Home page -->
+                <a class="brand" href="index.html">Rochak Rimal</a>
+
+                <!-- Menu links to other pages -->
+                <div>
+                    <a href="index.html">Home</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+
+            </nav>
+
+        </header>
+        <!-- HEADER ends here -->
+
+        <!-- ================= MAIN CONTENT ================= -->
+        <main>
+
+            <section class="wrap">
+            <!-- Skills section. wrap keeps content centered -->
+
+                <!-- Page heading -->
+                <h1>My skills</h1>
+
+                <div class="grid">
+                <!-- grid arranges skill cards in rows and columns -->
+                <!-- Every skill card has same structure: -->
+                <!-- small = your level, h3 = skill name -->
+
+                    <!-- Skill Card 1: HTML -->
+                    <article>
+                        <small>Beginner</small>
+                        <h3>HTML</h3>
+                    </article>
+
+                    <!-- Skill Card 2: CSS -->
+                    <article>
+                        <small>Beginner</small>
+                        <h3>CSS</h3>
+                    </article>
+
+                    <!-- Skill Card 3: JavaScript -->
+                    <article>
+                        <small>Beginner</small>
+                        <h3>JavaScript</h3>
+                    </article>
+
+                    <!-- Skill Card 4: Microsoft Excel -->
+                    <article>
+                        <small>Proficient</small>
+                        <h3>Microsoft Excel</h3>
+                    </article>
+
+                    <!-- Skill Card 5: AI Prompt Engineering -->
+                    <article>
+                        <small>Proficient</small>
+                        <h3>AI prompt engineering</h3>
+                    </article>
+
+                    <!-- Skill Card 6: Software Development -->
+                    <article>
+                        <small>Aspiring developer</small>
+                        <h3>Software development</h3>
+                    </article>
+
+                </div>
+                <!-- Grid ends here. To add a new skill, copy one article card above -->
+
+            </section>
+
+        </main>
+        <!-- MAIN CONTENT ends here -->
+
+        <!-- ================= FOOTER ================= -->
+        <footer class="wrap">
+            <!-- Bottom line of the page -->
+            Designed and built by Rochak Rimal
+        </footer>
+
+        <!-- Connect JavaScript file at end so page loads faster -->
+        <script src="script.js"></script>
+
+    </body>
+    <!-- BODY ends here -->
+
+</html>
+<!-- HTML document ends here -->

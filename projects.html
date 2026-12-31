@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<!-- Tells the browser: This is an HTML5 document -->
+
+<html lang="en">
+<!-- lang="en" means the language of this page is English -->
+
+    <head>
+    <!-- HEAD: Information about the page. NOT visible on screen -->
+
+        <meta charset="UTF-8">
+        <!-- Supports all characters and symbols correctly -->
+
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- Makes page responsive for mobile and laptop -->
+
+        <meta name="description" content="Portfolio of Rochak Rimal, a student in Nepal learning web development, 
+        Excel, software development and AI prompting.">
+        <!-- Description shown on Google search -->
+
+        <title>Projects | Rochak Rimal</title>
+        <!-- Title shown on browser tab -->
+
+        <!-- Load Google Fonts -->
+        <link href="https://fonts.googleapis.com/css2?
+        family=Bricolage+Grotesque:
+        wght@600;800
+        &family=DM+Sans:
+        wght@400;600
+        &display=swap" 
+        rel="stylesheet">
+
+        <!-- Connect CSS file for design -->
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+
+    <body>
+    <!-- BODY: Everything visible starts here -->
+
+        <!-- ================= HEADER / NAVIGATION ================= -->
+        <header>
+            <nav class="wrap" aria-label="Main">
+
+                <!-- Your name / logo, goes to Home -->
+                <a class="brand" href="index.html">Rochak Rimal</a>
+
+                <!-- Menu links -->
+                <div>
+                    <a href="index.html">Home</a>
+                    <a href="skills.html">Skills</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+
+            </nav>
+        </header>
+
+        <!-- ================= MAIN CONTENT ================= -->
+        <main>
+
+            <section class="wrap" id="projects">
+            <!-- Projects section -->
+
+                <!-- Page heading -->
+                <h1>My projects</h1>
+
+                <!-- Page introduction -->
+                <p>
+                    Projects I built while learning programming and data management,
+                    from Excel workbooks and Python management systems to small games.
+                </p>
+
+                <!-- ========== GROUP 1: AI PROMPT ENGINEERING ========== -->
+                <h2 class="group">AI prompt engineering</h2>
+
+                <div class="grid">
+                <!-- grid class arranges cards in rows and columns -->
+
+                    <!-- Project Card: Crown Brawl game -->
+                    <article>
+                        <h3>Crown Brawl</h3>
+                        <p>AI-prompted browser game built with creative prompting.</p>
+                        <p>
+                            <!-- Opens game in new tab -->
+                            <a class="btn" href="https://crawn-brawl.netlify.app" 
+                            rel="noopener" 
+                            target="_blank">
+                                Play Crown Brawl
+                            </a>
+                        </p>
+                    </article>
+
+                    <!-- Project Card: Ancient Parkour game -->
+                    <article>
+                        <h3>Ancient Parkour</h3>
+                        <p>Parkour-style browser game created with AI prompting.</p>
+                        <p>
+                            <a class="btn" href="https://ancientparkour.netlify.app" 
+                            rel="noopener" 
+                            target="_blank">
+                                Play Ancient Parkour
+                            </a>
+                        </p>
+                    </article>
+
+                </div>
+                <!-- AI group ends -->
+
+                <!-- ========== GROUP 2: EXCEL AND DATA ========== -->
+                <!-- Every Excel card has same structure: -->
+                <!-- small = category, h3 = title, p = description, project-file = download box -->
+
+                <h2 class="group">Excel and data</h2>
+
+                <div class="grid">
+
+                    <!-- Excel Project: Customer Database -->
+                    <article>
+                        <small>Excel</small>
+                        <h3>Customer Database</h3>
+                        <p>Customer records with Customer ID, name, city, phone number and purchased product tracking.</p>
+
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">Customer_Database.xlsx</p>
+                            <!-- download attribute downloads file instead of opening it -->
+                            <a class="btn" 
+                            download href="projects/excel/Customer_Database.xlsx">Download file</a>
+                        </div>
+                    </article>
+
+                    <!-- Excel Project: Customer Database Basic -->
+                    <article>
+                        <small>Excel</small>
+                        <h3>Customer Database (Basic)</h3>
+                        <p>A simple customer list with serial number, customer name, address and phone number.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">Customer_Database_1.xlsx</p>
+                            <a class="btn" download href="projects/excel/Customer_Database_1.xlsx">Download file</a>
+                        </div>
+                    </article>
+
+                    <!-- Excel Project: Data Cleaning using PROPER, TRIM, CLEAN -->
+                    <article>
+                        <small>Excel</small>
+                        <h3>Data Cleaning</h3>
+                        <p>Cleaned messy customer names and city data using Excel text functions: PROPER, TRIM and CLEAN.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">Data_Cleaning.xlsx</p>
+                            <a class="btn" download href="projects/excel/Data_Cleaning.xlsx">Download file</a>
+                        </div>
+                    </article>
+
+                    <!-- Excel Project: Employee Data Analysis -->
+                    <article>
+                        <small>Excel</small>
+                        <h3>Employee Data Analysis</h3>
+                        <p>Employee salary, performance and department analysis with totals and averages.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">Employee_Data.xlsx</p>
+                            <a class="btn" download href="projects/excel/Employee_Data.xlsx">Download file</a>
+                        </div>
+                    </article>
+
+                    <!-- Excel Project: Employee Salary Sheet -->
+                    <article>
+                        <small>Excel</small>
+                        <h3>Employee Salary Sheet</h3>
+                        <p>Basic salary, allowance and deduction calculation to find total and net salary, with highest, 
+                        lowest and average salary summary.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">Employee_Salary.xlsx</p>
+                            <a class="btn" download href="projects/excel/Employee_Salary.xlsx">Download file</a>
+                        </div>
+                    </article>
+
+                    <!-- Excel Project: Employee Sheets -->
+                    <article>
+                        <small>Excel</small>
+                        <h3>Employee Sheets</h3>
+                        <p>Employee records with department, salary and attendance, plus highest and average salary calculation.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">Employee_Sheets.xlsx</p>
+                            <a class="btn" download href="projects/excel/Employee_Sheets.xlsx">Download file</a>
+                        </div>
+                    </article>
+
+                    <!-- Excel Project: Employee Dropdown validation -->
+                    <article>
+                        <small>Excel</small>
+                        <h3>Employee Dropdown</h3>
+                        <p>Data validation practice with dropdown lists for employee department and Active/Inactive status.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">employee_dropdown.xlsx</p>
+                            <a class="btn" download href="projects/excel/employee_dropdown.xlsx">Download file</a>
+                        </div>
+                    </article>
+
+                    <!-- Excel Project: Employee Summary Advanced -->
+                    <article>
+                        <small>Excel</small>
+                        <h3>Employee Summary (Advanced Dropdown)</h3>
+                        <p>Employee ID, department, salary, joining date and attendance records with a summary of total, highest, lowest and average salary.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">employee_dropdown_ad..xlsx</p>
+                            <a class="btn" download href="projects/excel/employee_dropdown_ad..xlsx">Download file</a>
+                        </div>
+                    </article>
+
+                    <!-- Excel Project: Inventory Management -->
+                    <article>
+                        <small>Excel</small>
+                        <h3>Inventory Management</h3>
+                        <p>Product stock tracking with quantity, unit price, total stock value, low-stock status and reorder remarks.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">Inventory_Management.xlsx</p>
+                            <a class="btn" download href="projects/excel/Inventory_Management.xlsx">Download file</a>
+                        </div>
+                    </article>
+
+                    <!-- Excel Project: Product Inventory Advanced profit calculation -->
+                    <article>
+                        <small>Excel</small>
+                        <h3>Product Inventory (Advanced)</h3>
+                        <p>Purchase vs selling price analysis with stock status, profit per unit, total expected profit and low-stock count.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">product_inventory_adv..xlsx</p>
+                            <a class="btn" download href="projects/excel/product_inventory_adv..xlsx">Download file</a>
+                        </div>
+                    </article>
+
+                </div>
+                <!-- Excel group ends -->
+
+                <!-- ========== GROUP 3: PYTHON MANAGEMENT SYSTEMS ========== -->
+                <h2 class="group">Python - Management Systems</h2>
+
+                <div class="grid">
+
+                    <!-- Python Project: Attendance Management -->
+                    <article>
+                        <small>Python</small>
+                        <h3>Attendance Management</h3>
+                        <p>A menu-driven system to add, view, update, search, delete and count attendance records, marking each person 
+                        Present or Absent.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">attendance.py</p>
+                            <a class="btn" download 
+                            href="projects/python/attendance.py">Download file</a>
+                        </div>
+                    </article>
+
+                    <!-- Python Project: Contact Book -->
+                    <article>
+                        <small>Python</small>
+                        <h3>Contact Book</h3>
+                        <p>A simple contact book to store, search and manage names and phone numbers.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">contactbook.py</p>
+                            <a class="btn" download href="projects/python/contactbook.py">Download file</a>
+                        </div>
+                    </article>
+
+                    <!-- Python Project: Employee Management -->
+                    <article>
+                        <small>Python</small>
+                        <h3>Employee Management</h3>
+                        <p>Add, view, update, search and delete employee records, including salary information.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">empmanagement.py</p>
+                            <a class="btn" download href="projects/python/empmanagement.py">Download file</a>
+                        </div>
+                    </article>
+
+                    <!-- Python Project: Expenses Tracker -->
+                    <article>
+                        <small>Python</small>
+                        <h3>Expenses Tracker</h3>
+                        <p>Track daily expenses with options to add, update, search and count expense entries.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">expensestracker.py</p>
+                            <a class="btn" download href="projects/python/expensestracker.py">Download file</a>
+                        </div>
+                    </article>
+
+                    <!-- Python Project: Inventory Management -->
+                    <article>
+                        <small>Python</small>
+                        <h3>Inventory Management</h3>
+                        <p>Manage product inventory with quantity tracking, so stock can be added, checked and updated.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">inventorymanagement.py</p>
+                            <a class="btn" download href="projects/python/inventorymanagement.py">Download file</a>
+                        </div>
+                    </article>
+
+                </div>
+                <!-- Python Management group ends -->
+
+                <!-- ========== GROUP 4: PYTHON EVERYDAY TOOLS ========== -->
+                <h2 class="group">Python - Everyday Tools</h2>
+
+                <div class="grid">
+
+                    <!-- Python Project: File Management App -->
+                    <article>
+                        <small>Python</small>
+                        <h3>File Management App</h3>
+                        <p>Create, view, read, edit and delete files directly using Python file handling.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">filemanagement.py</p>
+                            <a class="btn" download href="projects/python/filemanagement.py">Download file</a>
+                        </div>
+                    </article>
+
+                    <!-- Python Project: Hotel Menu Ordering -->
+                    <article>
+                        <small>Python</small>
+                        <h3>Hotel Menu Ordering</h3>
+                        <p>A restaurant menu ordering system where you can order multiple items and calculate the total bill.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">hotelmenu.py</p>
+                            <a class="btn" download href="projects/python/hotelmenu.py">Download file</a>
+                        </div>
+                    </article>
+
+                </div>
+                <!-- Python Tools group ends -->
+
+                <!-- ========== GROUP 5: PYTHON GAMES ========== -->
+                <h2 class="group">Python - Games</h2>
+
+                <div class="grid">
+
+                    <!-- Python Game: Number Guessing -->
+                    <article>
+                        <small>Python</small>
+                        <h3>Number Guessing Game</h3>
+                        <p>Guess the secret number between 1 and 100, with high/low hints guiding you to the answer.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">numberguessing.py</p>
+                            <a class="btn" download href="projects/python/numberguessing.py">Download file</a>
+                        </div>
+                    </article>
+
+                    <!-- Python Game: Dice Rolling -->
+                    <article>
+                        <small>Python</small>
+                        <h3>Dice Rolling Game</h3>
+                        <p>A 6-round dice game played against the computer, with scores tracked across rounds.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">dicerollinggame.py</p>
+                            <a class="btn" download href="projects/python/dicerollinggame.py">Download file</a>
+                        </div>
+                    </article>
+
+                    <!-- Python Game: Football Toss -->
+                    <article>
+                        <small>Python</small>
+                        <h3>Football Toss (Head or Tail)</h3>
+                        <p>A coin toss game with a Ball/Post choice simulation, inspired by a football match toss.</p>
+                        <div class="project-file">
+                            <small>Project file</small>
+                            <p class="project-file-name">footballtoss.py</p>
+                            <a class="btn" download href="projects/python/footballtoss.py">Download file</a>
+                        </div>
+                    </article>
+
+                </div>
+                <!-- Python Games group ends -->
+
+            </section>
+
+        </main>
+        <!-- MAIN ends -->
+
+        <!-- ================= FOOTER ================= -->
+        <footer class="wrap">
+            Designed and built by Rochak Rimal
+        </footer>
+
+        <!-- Connect JavaScript file at end for faster loading -->
+        <script src="script.js"></script>
+
+    </body>
+
+</html>
